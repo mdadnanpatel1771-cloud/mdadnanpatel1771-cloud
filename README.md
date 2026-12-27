@@ -1,19 +1,21 @@
-A user-friendly web application to browse, manage, and discover books online.
+## 📊 GitHub Stats
 
-<div align="left">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=mdadnanpatel1771-cloud&repo=book-box-web-application&theme=nord&border_color=7dd3fc&title_color=7dd3fc" alt="Book Box Web Application" />
-  <h2>
-  <img src="https://img.icons8.com/color/96/book-shelf.png" width="32" height="32"> Book Box Web Application </h2>
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=mdadnanpatel1771-cloud&show_icons=true&theme=nord&border_color=7dd3fc&title_color=7dd3fc&icon_color=7dd3fc&text_color=ffffff" alt="GitHub Stats" height="165"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mdadnanpatel1771-cloud&layout=compact&theme=nord&border_color=7dd3fc&title_color=7dd3fc&text_color=ffffff" alt="Top Languages" height="165"/>
+
+<img src="https://streak-stats.demolab.com?user=mdadnanpatel1771-cloud&theme=nord&border=7dd3fc&ring=7dd3fc&fire=7dd3fc&currStreakLabel=7dd3fc" alt="GitHub Streak" />
+
 </div>
 
-| Layer | Technology |
-@@ -65,7 +66,8 @@ A user-friendly web application to browse, manage, and discover books online.
-A responsive multi-cuisine restaurant website that enhances the dining experience through easy reservations and online ordering.
+---
 
-<div align="left">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=mdadnanpatel1771-cloud&repo=vibe-and-dine-multi-cuisine-restaurant-web-app&theme=nord&border_color=7dd3fc&title_color=7dd3fc" alt="Vibe and Dine" />
-  <h2>
-  <img src="https://img.icons8.com/color/96/restaurant.png" width="32" height="32"> Vibe and Dine </h2>
+## 🏆 Trophies
+
+<div align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=mdadnanpatel1771-cloud&theme=nord&no-frame=true&no-bg=true&row=1&column=7" alt="GitHub Trophies" />
 </div>
 
-| Layer | Technology |
+
+---
